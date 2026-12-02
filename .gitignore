@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / Packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Runtime logs & local user configs
+ai_img_studio/logs/*.log
+ai_img_studio/user_config/
+
+# Large model weights (download via scripts/download_weights.py)
+ai_img_studio/weights/*.pth
+ai_img_studio/weights/*.pt
+ai_img_studio/weights/det_model/*.onnx
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
