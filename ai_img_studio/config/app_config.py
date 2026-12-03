@@ -8,9 +8,11 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
 
+from ai_img_studio import __version__
+
 APP_NAME = "AI Image Enhancer Studio"
 APP_ID = "AIImageEnhancerStudio"
-APP_VERSION = "1.0.0"
+APP_VERSION = __version__
 SETTINGS_SCHEMA_VERSION = 1
 
 SUPPORTED_IMAGE_EXTENSIONS: tuple[str, ...] = (
